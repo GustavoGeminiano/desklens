@@ -1,18 +1,18 @@
-# Dependências Node
+# Node dependencies
 node_modules/
 
-# Build e cache do Rust / Tauri
+# Rust / Tauri build and cache
 target/
 src-tauri/target/
 src-tauri/gen/
 
-# Arquivos de sistema e notas privadas locais
+# System files and local private notes
 .DS_Store
 Thumbs.db
 *.log
 app.log
 .env
-# Sistema e agentes
+# System and agents
 .agents/
 src-tauri/.cargo/
 ANTIGRAVITY_HANDOVER.md
