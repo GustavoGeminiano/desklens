@@ -483,7 +483,7 @@ window.addEventListener("DOMContentLoaded", async () => {
       }
 
       pill.title = translated
-        ? `Tradução: "${item.text}" • Clique para copiar • Arraste para copiar várias linhas`
+        ? `Translation: "${item.text}" • Click to copy • Drag to copy multiple lines`
         : `Drag to select phrase • Double-click for full line • Click for word: "${item.text}"`;
 
       const pillObj = {
